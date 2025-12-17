@@ -1,0 +1,43 @@
+
+---
+
+# 🧾 `.gitignore`
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Build / Cache
+dist/
+build/
+.eggs/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/

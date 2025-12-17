@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-openai
+langchain-anthropic
+langchain-groq
+langchain-google-genai
+sqlalchemy
+python-dotenv
+pydantic>=2.5
